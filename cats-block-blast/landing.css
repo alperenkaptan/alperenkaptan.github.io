@@ -4,3 +4,13 @@
 @media(max-width:380px){nav a{padding:5px 7px}.scene{--cat:105px}.hero p{max-width:225px}.piece{--s:15px}}@media(prefers-reduced-motion:reduce){.badge{transition:none}}
 html[lang="en"] [data-language="tr"],html[lang="tr"] [data-language="en"]{display:none}
 @media(max-width:680px){nav{flex-wrap:wrap;row-gap:0}}
+
+.languages{position:relative;z-index:5}
+.languages summary,.language-options a{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:14px;font-weight:bold}
+.languages summary{padding:7px 9px;cursor:pointer;list-style:none;border-radius:16px}
+.languages summary::-webkit-details-marker{display:none}
+.languages summary::after{content:"";border:solid currentColor;border-width:0 1.5px 1.5px 0;padding:2px;transform:rotate(45deg);margin:0 2px 3px}
+.languages summary:focus-visible{outline:3px solid #7742ae}
+.languages img{border-radius:2px;box-shadow:0 0 0 1px #34254622}
+.language-options{position:absolute;right:0;top:100%;padding:4px;border:1px solid var(--line);background:var(--paper);border-radius:12px;box-shadow:0 4px 12px #34254624}
+@media(max-width:680px){.top{flex-direction:column}.top nav{max-width:100%}.languages summary{font-size:13px}}
